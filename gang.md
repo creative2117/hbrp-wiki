@@ -1,7 +1,7 @@
 # Gäng och Syndikatet
 
 ## Bli gäng
-Whitelistade gäng (WL-gäng) skapas via staben. Gängpaket beställs i Butiken, och du **öppnar en ticket i Discord först**.
+Whitelistade gäng (WL-gäng) skapas av serverns admins. Gängpaket beställs i Butiken, och du **öppnar en ticket i Discord först**.
 
 ## Syndikatet – gängets padda
 Syndikatet är gängets chefsmeny. Där finns:
