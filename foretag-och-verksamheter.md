@@ -1,7 +1,7 @@
 # Whitelistjobb, företag och egna verksamheter
 
 ## Jobb med anställning
-De här jobben söks inte i Arbetsförmedlingen. Kontakta företaget i spelet eller sök via ansökan på Discord.
+De här jobben söks inte i Arbetsförmedlingen. Ett whitelistjobb är bara ett jobb som har en chef. Du söker **i spelet** genom att kontakta chefen för jobbet, till exempel via telefonen eller på arbetsplatsen. Du behöver inte söka i Discord. (Whitelist i Discord krävs bara för att komma in på servern alls.)
 
 | Jobb | Vad man gör |
 |---|---|

@@ -1,7 +1,7 @@
 # Kom igång
 
 ## Komma in på servern
-- Högberget Roleplay har **whitelist**. Du kommer bara in om du har rätt roll i Discord (discord.gg/hbrp). Ansökan görs via Discord.
+- Högberget Roleplay har **whitelist**. Du kommer bara in om du har rätt roll i Discord (discord.gg/hbrp). Ansökan om whitelist görs via Discord. Det är den enda ansökan som görs där. Jobb söker du i spelet.
 - Är servern full hamnar du i **kön** och släpps in när det blir plats.
 
 ## Karaktärsvalet
