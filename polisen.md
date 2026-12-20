@@ -14,7 +14,7 @@
 - Straffet sitter på karaktären, även om du byter karaktär.
 
 ## Som polis
-Polisen är ett whitelistjobb, alltså ett jobb med en chef. Du söker i spelet genom att kontakta polisens chef.
+Polisen är ett whitelistjobb, alltså ett jobb med en chef. Du söker i spelet genom att kontakta polisens chef. Chefsroller söks i en ticket i Discord.
 - Polisstationen ligger på **Mission Row**.
 - **Registret** är polisens padda (öppnas vid Polishuset eller med `/registret` i tjänst): personregister, fordon, brottskatalog, böter, efterlysningar och domar.
 - **Forensik:** fingeravtryck och blod (DNA) kan säkras och analyseras.

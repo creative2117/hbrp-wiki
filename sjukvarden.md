@@ -17,7 +17,7 @@
 Apoteket säljer läkemedel. Det finns arton läkemedel med olika effekter.
 
 ## Som sjukvårdare
-Sjukvården är ett whitelistjobb, alltså ett jobb med en chef. Du söker i spelet genom att kontakta sjukvårdens chef.
+Sjukvården är ett whitelistjobb, alltså ett jobb med en chef. Du söker i spelet genom att kontakta sjukvårdens chef. Chefsroller söks i en ticket i Discord.
 - **MedTab** (paddan) med larm, patientjournaler och rapporter.
 - **Inspektera** en patient: puls, blodtryck, syremättnad, kroppssiluett med skador eller dödsorsak.
 - **Behandla** skador per zon och **återuppliva** nedsläckta patienter.

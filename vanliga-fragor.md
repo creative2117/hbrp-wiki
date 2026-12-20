@@ -13,7 +13,10 @@ I Discord. Se [Regler](regler.md).
 Gå till Arbetsförmedlingen i Kronstad Centrum och sök jobb som sopgubbe. Se [Arbetsförmedlingen](jobb-arbetsformedlingen.md).
 
 **Hur blir jag polis eller sjukvårdare?**
-Det är whitelistjobb, alltså jobb med en chef. Du söker i spelet genom att kontakta chefen för jobbet. Whitelist i Discord behövs bara för att komma in på servern.
+Det är whitelistjobb, alltså jobb med en chef. Du söker i spelet genom att kontakta chefen för jobbet. Söker du till en chefsroll gör du det i en ticket i Discord.
+
+**Hur söker jag till en chefsroll?**
+Öppna en ticket i Discord.
 
 **Var köper jag körkort och ID-kort?**
 Vid polisens disk. Nya karaktärer har inget körkort.
