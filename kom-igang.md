@@ -8,7 +8,7 @@
 - När du loggar in sitter dina karaktärer i en soffa i ett motellrum. Klicka på en namnskylt (eller tryck siffran) för att se karaktären: jobb, gäng, telefonnummer, pengar och när du senast spelade.
 - **Enter** spelar, **Esc** går tillbaka. Den lediga platsen har en streckad skylt – klicka på den för att skapa en ny karaktär.
 - Du har två karaktärsplatser från början. En tredje plats kan köpas i [Butiken](hb-mynt-och-sasongspasset.md).
-- En karaktär raderas inte direkt i spelet. En begäran om radering går till en ticket i Discord där serverns admins beslutar.
+- **Ta bort en karaktär:** i karaktärsvalet klickar du på karaktären du vill ta bort och trycker på **soptunnan**. Skicka sedan in ansökan. Karaktären raderas inte direkt – ansökan kommer in som en ticket i Discord där serverns admins granskar den och godkänner eller nekar.
 
 ## Första gången: motellet
 - En ny karaktär väljer ett av **tre motell** i stan. Du hamnar i ditt eget motellrum och skapar ditt utseende vid garderoben.

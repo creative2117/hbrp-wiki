@@ -43,7 +43,7 @@ Ja, mynten sitter på kontot. Se [HB Mynt](hb-mynt-och-sasongspasset.md).
 Öppna Butiken, tryck Köp HB Mynt och lös in transaktions-id:t (`tbx-...`) från kvittot.
 
 **Hur raderar jag en karaktär?**
-Begäran går till en ticket i Discord, där serverns admins beslutar.
+Gå till karaktärsvalet, klicka på karaktären du vill ta bort och tryck på soptunnan. Skicka in ansökan. Den kommer in som en ticket i Discord där serverns admins granskar den och godkänner eller nekar. Se [Kom igång](kom-igang.md).
 
 **Jag ligger nere och ingen kommer.**
 Håll in E för att ge upp, eller skriv `/gerupp`. Du vaknar på akuten.
