@@ -5,10 +5,12 @@
 - Är servern full hamnar du i **kön** och släpps in när det blir plats.
 
 ## Karaktärsvalet
-- När du loggar in sitter dina karaktärer i en soffa i ett motellrum. Klicka på en namnskylt (eller tryck siffran) för att se karaktären: jobb, gäng, telefonnummer, pengar och när du senast spelade.
-- **Enter** spelar, **Esc** går tillbaka. Den lediga platsen har en streckad skylt – klicka på den för att skapa en ny karaktär.
-- Du har två karaktärsplatser från början. En tredje plats kan köpas i [Butiken](hb-mynt-och-sasongspasset.md).
-- **Ta bort en karaktär:** i karaktärsvalet klickar du på karaktären du vill ta bort och trycker på **soptunnan**. Skicka sedan in ansökan. Karaktären raderas inte direkt – ansökan kommer in som en ticket i Discord där serverns admins granskar den och godkänner eller nekar.
+- När du loggar in visas en telefon på skärmen. Varje karaktär är en notis på låsskärmen, med namn, jobb, gäng och när du senast spelade.
+- Klicka på en notis (eller tryck siffran, byt med **↑ ↓**) för att välja karaktären. Saldot i Kronvalvet syns på låsskärmen.
+- **Svep upp** längst ner på telefonen, eller tryck **Enter**, för att spela.
+- **Plusset** nere till höger skapar en ny karaktär på en ledig plats.
+- Du har två karaktärsplatser från början. Den tredje syns som en låst plats och kan köpas i [Butiken](hb-mynt-och-sasongspasset.md).
+- **Ta bort en karaktär:** välj karaktären, tryck på **soptunnan** nere till vänster, skriv varför den ska tas bort och tryck *Skicka ansökan*. Karaktären finns kvar tills ansökan är behandlad. Ansökan kommer in som en ticket i Discord, där serverns admins granskar den och godkänner eller nekar. Godkänns den försvinner allt som tillhör karaktären: pengar, fordon, bostad och inventarie. HB Mynt behåller du.
 
 ## Första gången: motellet
 - En ny karaktär väljer ett av **tre motell** i stan. Du hamnar i ditt eget motellrum och skapar ditt utseende vid garderoben.
